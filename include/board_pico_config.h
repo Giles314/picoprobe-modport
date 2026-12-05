@@ -30,16 +30,17 @@
 #define PROBE_CDC_UART
 
 // PIO config
+// GP3/GP4/GP5 damaged on this board: SWD on GP6/GP7, UART on GP8/GP9
 #define PROBE_SM 0
-#define PROBE_PIN_OFFSET 2
-#define PROBE_PIN_SWCLK (PROBE_PIN_OFFSET + 0) // 2
-#define PROBE_PIN_SWDIO (PROBE_PIN_OFFSET + 1) // 3
+#define PROBE_PIN_OFFSET 6
+#define PROBE_PIN_SWCLK (PROBE_PIN_OFFSET + 0) // 6
+#define PROBE_PIN_SWDIO (PROBE_PIN_OFFSET + 1) // 7
 // Target reset config
 #define PROBE_PIN_RESET 1
 
 // UART config
-#define PROBE_UART_TX 4
-#define PROBE_UART_RX 5
+#define PROBE_UART_TX 8
+#define PROBE_UART_RX 9
 #define PROBE_UART_INTERFACE uart1
 #define PROBE_UART_BAUDRATE 115200
 
